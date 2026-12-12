@@ -27,7 +27,7 @@ Everything below is **free**, and built and maintained by one person in Livorno,
 |---|---|---|
 | **[Il Quizzone](https://www.enricofanucchi.com/en/app/il-quizzone?utm_source=github&utm_campaign=profile)** | A quiz game with The Tower mode, 1 vs 1 duels and Live Events (Italian). | [Google Play](https://play.google.com/store/apps/details?id=com.quizzone.quizzone) · [App Store](https://apps.apple.com/it/app/il-quizzone/id6829086770) · [Web](https://www.il-quizzone.it) |
 | **[CamIT](https://www.enricofanucchi.com/en/app/camit?utm_source=github&utm_campaign=profile)** | Italy's public webcams, live, on a map. | [Google Play](https://play.google.com/store/apps/details?id=live.camit.app) · [App Store](https://apps.apple.com/it/app/camit-webcam-e-meteo-italia/id6830769280) · [Web](https://camit.live) |
-| **[Animalandia](https://www.enricofanucchi.com/en/animalandia?utm_source=github&utm_campaign=profile)** | A gentle game for toddlers: 20 mini games with 20 animals, no ads and no in-app purchases. | [App Store](https://apps.apple.com/app/id6835056531) |
+| **[Animalandia](https://www.enricofanucchi.com/en/animalandia?utm_source=github&utm_campaign=profile)** | A gentle game for toddlers: 20 mini games with 20 animals, no ads and no in-app purchases. | [Google Play](https://play.google.com/store/apps/details?id=it.animalandia.animalandia) · [App Store](https://apps.apple.com/app/id6835056531) |
 | **[UsatoPrezzi](https://www.enricofanucchi.com/en/app/usatoprezzi?utm_source=github&utm_campaign=profile)** | Fair prices for used and refurbished items (Italian). | [Web](https://usatoprezzi.it) |
 
 #### Keep them free
